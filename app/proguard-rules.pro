@@ -1,0 +1,12 @@
+-keepattributes *Annotation*, InnerClasses, Signature
+-keep class com.google.mediapipe.** { *; }
+-dontwarn com.google.mediapipe.**
+-keep class com.google.protobuf.** { *; }
+-dontwarn com.google.protobuf.**
+-dontwarn okhttp3.**
+-dontwarn okio.**
+-dontwarn javax.annotation.**
+-dontwarn kotlinx.serialization.**
+-keep,includedescriptorclasses class com.samartha.synai.**$$serializer { *; }
+-keepclassmembers class com.samartha.synai.** { *** Companion; }
+-keepclasseswithmembers class com.samartha.synai.** { kotlinx.serialization.KSerializer serializer(...); }
