@@ -1,3 +1,8 @@
+# SynAI-Android
+AI for everyone and everything
+
+---
+
 # SynAI – Android app (Kotlin + Jetpack Compose)
 
 Bring-your-own-AI chat + agent app.
