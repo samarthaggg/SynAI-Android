@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SynAI Privacy Policy</title>
+<style>
+  :root { --bg:#fff; --fg:#1d2330; --muted:#5b6475; --line:#e3e6ec; --accent:#4f46e5; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#12151c; --fg:#e8eaf0; --muted:#9aa3b5; --line:#262b36; --accent:#8b8cff; } }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:2rem; margin:0 0 4px; }
+  h2 { font-size:1.2rem; margin:2rem 0 .5rem; padding-top:1rem; border-top:1px solid var(--line); }
+  p.meta { color:var(--muted); margin:0 0 1.5rem; }
+  a { color:var(--accent); }
+  table { border-collapse:collapse; width:100%; font-size:.95rem; }
+  th, td { text-align:left; vertical-align:top; padding:8px 10px; border:1px solid var(--line); }
+  th { background:rgba(127,127,127,.08); }
+  .wrap { overflow-x:auto; }
+</style>
+</head>
+<body>
+<main>
+<h1>SynAI Privacy Policy</h1>
+<p class="meta">Last updated: December 20, 2026 · App: SynAI (Android, package <code>com.samartha.synai</code>)</p>
+
+<p>This policy explains what information the SynAI app ("SynAI", "the app", "we") handles, where it goes, and the choices you have. SynAI is published by <strong>[DEVELOPER NAME]</strong> ("developer", "we"). You can contact us at <a href="mailto:[SUPPORT EMAIL]">[SUPPORT EMAIL]</a>.</p>
+
+<h2>1. The short version</h2>
+<ul>
+  <li>SynAI is a "bring your own AI" chat and agent app. <strong>We do not run a backend server, and we do not require an account.</strong> We do not receive your chats, API keys, or notes.</li>
+  <li>Your chats, saved notes, and settings are stored <strong>on your device</strong>.</li>
+  <li>When you chat using a cloud or network AI endpoint <strong>that you configure</strong>, your messages are sent <strong>directly from your phone to that provider</strong>. Their privacy policy then applies.</li>
+  <li>If you use the on-device model, your chat stays on your phone.</li>
+  <li>The app shows ads through Google AdMob, which collects certain device and advertising data (see section 5).</li>
+</ul>
+
+<h2>2. Information stored on your device</h2>
+<div class="wrap"><table>
+<tr><th>Data</th><th>Purpose</th><th>Where it lives</th></tr>
+<tr><td>Conversations (your messages and AI replies)</td><td>Show your chat history</td><td>Private app storage on your device only. Delete a chat in the app to remove it.</td></tr>
+<tr><td>Connection settings: endpoint URL, model name, temperature, and your API key</td><td>Let you talk to the AI provider you choose</td><td>On your device only. API keys are encrypted using the Android Keystore.</td></tr>
+<tr><td>System prompt and app preferences</td><td>Customize the assistant, remember onboarding and active connection</td><td>On your device only.</td></tr>
+<tr><td>Notes saved by agent mode</td><td>Let the assistant remember things you ask it to save</td><td>Private app storage on your device only.</td></tr>
+<tr><td>On-device model files (imported or downloaded)</td><td>Run the offline model</td><td>Private app storage on your device only.</td></tr>
+</table></div>
+<p>The app disables Android's cloud backup (<code>allowBackup=false</code>), so this data is not copied to Google Drive backups. Uninstalling the app removes all of it.</p>
+
+<h2>3. Information sent to third parties because of what you choose to do</h2>
+<p><strong>AI providers you configure.</strong> When you send a message using a cloud or network endpoint (for example OpenAI, Anthropic, Google Gemini, Groq, OpenRouter, DeepSeek, or a server you run such as Ollama or LM Studio), the app sends your conversation text, your system prompt, the model name, and your API key to the URL you entered. This is how the feature works. We do not see or control this traffic. The provider's own terms and privacy policy govern how they handle it. Do not enter personal, confidential, or sensitive information unless you are comfortable with that provider receiving it. If you point the app at a plain <code>http://</code> address (for example on your home network), that traffic is not encrypted in transit.</p>
+
+<p><strong>Agent mode tools.</strong> If you turn on agent mode, the AI model can request actions, which are shown to you in the chat:</p>
+<ul>
+  <li><em>Web search</em>: the search query is sent to DuckDuckGo (<code>html.duckduckgo.com</code>).</li>
+  <li><em>Fetch URL</em>: the app downloads the public web page the model asks for. That website sees your IP address and a generic user-agent string. Local and private-network addresses are blocked.</li>
+  <li><em>Device info</em>: returns your phone's manufacturer and model, Android version, and battery percentage to the AI model, which means it is sent to your chosen AI provider.</li>
+  <li><em>Date/time, calculator, notes</em>: run on your device. Anything a tool returns, including the content of your saved notes, becomes part of the conversation and is sent to your chosen AI provider.</li>
+</ul>
+<p>The agent has no access to your contacts, SMS, call log, location, camera, microphone, or files outside the app.</p>
+
+<p><strong>Model downloads.</strong> If you download an on-device model from a link you provide (for example Hugging Face), the app connects to that host and, if you entered one, sends your access token to it. We do not store that token.</p>
+
+<p><strong>Reporting a response.</strong> The flag icon on an AI reply opens your email app with that reply text pre-filled so you can send it to us. Nothing is sent unless you press send in your email app.</p>
+
+<h2>4. On-device AI</h2>
+<p>If you choose the on-device model, prompts and replies are processed locally using Google's MediaPipe LLM Inference library and are not sent over the network.</p>
+
+<h2>5. Advertising (Google AdMob)</h2>
+<p>SynAI is free and shows banner and interstitial ads served by Google AdMob. Google and its ad partners may collect and use the following, as described in <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://support.google.com/admob/answer/6128543">AdMob data disclosures</a>:</p>
+<ul>
+  <li>Advertising ID and other device identifiers</li>
+  <li>IP address and approximate location derived from it</li>
+  <li>Device and app information (model, OS version, app version, language)</li>
+  <li>Ad interactions, performance and diagnostic data</li>
+</ul>
+<p>This data is used to serve and measure ads, prevent fraud, and (where allowed) personalize ads. <strong>The content of your chats is not shared with AdMob by the app.</strong></p>
+<p>In the European Economic Area, the UK, and Switzerland, the app shows Google's consent form (UMP) before requesting ads, and ads are not requested until consent permits. You can change your choice at any time in <em>Settings → Ad privacy choices</em> where available. On Android you can also reset or delete your advertising ID or opt out of ad personalization in your device's Settings → Google → Ads.</p>
+
+<h2>6. Permissions</h2>
+<ul>
+  <li><strong>Internet</strong> and <strong>network state</strong>: to reach the AI endpoint you configure, load ads, run agent web tools, and download models.</li>
+</ul>
+<p>The app does not request access to your location, contacts, microphone, camera, photos, or SMS. Importing a model file uses Android's file picker, which gives the app access only to the file you select.</p>
+
+<h2>7. Analytics and tracking</h2>
+<p>We do not use our own analytics or crash-reporting services and we do not build user profiles. The only third-party SDKs that collect data are the Google AdMob / Google Mobile Ads and User Messaging Platform SDKs.</p>
+
+<h2>8. Data retention and your choices</h2>
+<ul>
+  <li><strong>Delete a conversation</strong>: use the trash icon in the chat list.</li>
+  <li><strong>Delete a connection and its API key</strong>: use the delete icon in Settings → Connections.</li>
+  <li><strong>Delete downloaded model files</strong>: use the remove option for the on-device model in Settings.</li>
+  <li><strong>Delete everything</strong>: clear the app's storage in Android Settings or uninstall the app.</li>
+  <li>Data held by AI providers, DuckDuckGo, Hugging Face, or Google is retained under their own policies. Contact them directly to access or delete it.</li>
+</ul>
+<p>Because we do not collect your data on our own servers, we have nothing further to delete on our side. If you believe we hold information about you, email us and we will respond.</p>
+
+<h2>9. Your rights</h2>
+<p>Depending on where you live (for example under the GDPR in the EEA/UK, or the CCPA/CPRA in California), you may have rights to access, correct, delete, or restrict the use of your personal data, to object to processing, and to withdraw consent. We do not sell personal information. For data processed by Google through AdMob, use the controls in section 5. For other requests, contact <a href="mailto:[SUPPORT EMAIL]">[SUPPORT EMAIL]</a>. You may also lodge a complaint with your local data protection authority.</p>
+
+<h2>10. Children</h2>
+<p>SynAI is not directed to children and is intended for users aged 18 and over. We do not knowingly collect personal information from children. If you believe a child has used the app, contact us.</p>
+
+<h2>11. AI-generated content</h2>
+<p>Replies are generated by AI models that may be inaccurate, outdated, or inappropriate. Do not rely on them for medical, legal, or financial decisions. Use the flag icon on a reply to report problematic output.</p>
+
+<h2>12. Security</h2>
+<p>API keys are encrypted with a hardware-backed Android Keystore key where the device supports it, and app data is kept in private app storage that other apps cannot read on an unmodified device. No method of storage or transmission is perfectly secure. Keep your device updated and screen-locked, and use provider API keys with limited scope and spending caps.</p>
+
+<h2>13. Changes to this policy</h2>
+<p>We may update this policy from time to time. The "Last updated" date at the top shows the latest version. Material changes will be reflected in the app's store listing or in the app.</p>
+
+<h2>14. Contact</h2>
+<p><strong>[DEVELOPER NAME]</strong><br>Email: <a href="mailto:[SUPPORT EMAIL]">[SUPPORT EMAIL]</a></p>
+</main>
+</body>
+</html>
