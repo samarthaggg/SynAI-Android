@@ -1,6 +1,6 @@
 <resources>
     <string name="app_name">SynAI</string>
     <!-- Shown in "Report response" (required for generative-AI apps on Google Play). -->
-    <string name="support_email">your-email@example.com</string>
-    <string name="privacy_url">https://example.com/synai-privacy</string>
+    <string name="support_email">samarthaggg@gmail.com</string>
+    <string name="privacy_url">https://samarthaggg.github.io/SynAI-Android/</string>
 </resources>
